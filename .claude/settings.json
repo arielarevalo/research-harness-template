@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(document-skills)",
+      "Skill(hypothesis-generation)",
+      "Skill(literature-review)",
+      "Skill(markitdown)",
+      "Skill(peer-review)",
+      "Skill(resource-extraction)",
+      "Skill(scholar-evaluation)",
+      "Skill(scientific-critical-thinking)",
+      "Skill(scientific-schematics)",
+      "Skill(scientific-slides)",
+      "Skill(scientific-visualization)",
+      "Skill(scientific-writing)",
+      "WebFetch",
+      "WebSearch"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "network": {
+      "allowedHosts": ["*"]
+    }
+  }
+}
